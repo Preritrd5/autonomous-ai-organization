@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cyan: hsl(180, 100%, 55%);
+  --color-purple: hsl(260, 100%, 65%);
+  --color-magenta: hsl(300, 100%, 70%);
+  --color-holo: hsl(200, 100%, 70%);
+  --color-glass: rgba(255, 255, 255, 0.08);
+  --color-teal: hsl(170,100%,55%);
+  --color-amber: hsl(45,100%,55%);
+  --color-alert: hsl(0, 100%, 60%);
+  --font-sans: 'Inter', sans-serif;
+}
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  antialiased: true;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glow-ring-cyan { box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff; }
+.glow-ring-teal { box-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc; }
+.glow-ring-amber { box-shadow: 0 0 10px #ffbf00, 0 0 20px #ffbf00; }
+.glow-ring-alert { box-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000; }
